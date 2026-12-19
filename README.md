@@ -1,5 +1,5 @@
-# football-project
-Independent soccer articles, player profiles, and analysis.
+# Isthmus
+Isthmus: stories from across Central American football.
 
 <!DOCTYPE html>
 <html lang="en">
